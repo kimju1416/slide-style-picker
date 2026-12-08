@@ -1,6 +1,6 @@
 ---
-name: frontend-slides
-description: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.
+name: slide-style-picker
+description: "스타일 시안을 여러 장 먼저 보여 주고 고르게 한 뒤 만드는 단일 HTML 발표 슬라이드, 그리고 PPT(PPTX) 파일을 웹 슬라이드로 바꾸기(원작 zarazhangrui/frontend-slides, MIT). 사용자가 «스타일 골라서», «시안 여러 개 보여줘», «디자인부터 고르고 싶어», «색다른 디자인으로», «PPT 파일을 웹 슬라이드로 바꿔줘», «pptx를 html로», «frontend-slides», «스타일 피커로»라고 할 때만 이 스킬을 쓴다. 그냥 «슬라이드 만들어줘»·«발표자료»·«연수자료»는 web-slide-html, 발표자 화면·대본·타이머는 slide-presenter, 빈칸 공개형 수업 강의는 lecture-slide-html 담당이다. Use only when the user explicitly wants to pick a visual style from previews, convert a PPT/PPTX to web, or names frontend-slides / slide-style-picker."
 ---
 
 # Frontend Slides

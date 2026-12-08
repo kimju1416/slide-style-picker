@@ -1,0 +1,22 @@
+{
+  "name": "slide-style-picker",
+  "version": "2.1.0",
+  "description": "스타일 시안을 보고 골라 만드는 HTML 슬라이드 + PPT→웹 변환 (frontend-slides 포크). Zero-dependency HTML presentation generator with safe presets, bold template-library styles, PPT conversion, and anti-AI-slop design philosophy.",
+  "skills": "./skills/",
+  "author": {
+    "name": "zarazhangrui",
+    "url": "https://github.com/zarazhangrui"
+  },
+  "homepage": "https://github.com/kimju1416/slide-style-picker",
+  "repository": "https://github.com/zarazhangrui/frontend-slides",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "slides",
+    "html",
+    "design",
+    "powerpoint",
+    "animations",
+    "templates"
+  ]
+}

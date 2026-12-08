@@ -1,3 +1,25 @@
+# slide-style-picker — 스타일 시안 골라 만드는 웹 슬라이드
+
+[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)(MIT)를 포크해 **스킬 이름과 호출 조건만** 바꾼 저장소입니다. 본문·템플릿은 원작 그대로이고, 원작자 표시는 `LICENSE`에 있습니다.
+
+## 왜 이름을 바꿨나
+슬라이드 스킬을 여러 개 같이 쓰면 «슬라이드 만들어줘» 한마디에 어느 스킬이 잡힐지 들쭉날쭉해집니다. 그래서 역할을 나눴습니다.
+
+| 스킬 | 이렇게 말할 때 |
+|---|---|
+| web-slide-html (기본) | «슬라이드 만들어줘», «발표자료», «연수자료» |
+| **slide-style-picker** (이것) | «스타일 골라서», «시안 여러 개 보여줘», «PPT 파일을 웹 슬라이드로 바꿔줘» |
+| slide-presenter | «발표자 모드», «대본 보면서 발표», «테마 바꿔서» |
+| lecture-slide-html | 빈칸 공개·강사 대본이 있는 수업 강의 화면 |
+
+## 설치
+- Claude Code: `git clone https://github.com/kimju1416/slide-style-picker.git ~/.claude/skills/slide-style-picker`
+- claude.ai 업로드: 저장소의 `slide-style-picker.zip`을 스킬 업로드 화면에 올립니다.
+
+원작 업데이트 받기: `git remote add upstream https://github.com/zarazhangrui/frontend-slides.git && git pull upstream main` (SKILL.md 머리말 충돌은 이 저장소 쪽을 남깁니다.)
+
+---
+
 # Frontend Slides
 
 A coding-agent skill for creating stunning HTML presentations — from scratch or by converting PowerPoint files. It is packaged as a Claude Code plugin, and the core `SKILL.md` can also be read by other coding agents with filesystem and shell access.
